@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seinfeld Communications Analysis</title>
+    <!-- Load jQuery from the official Google CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="handleResize(); toggleRows();" id="body">
+    <div id="headContainer">
+        <img onclick="window.location.href=''" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Seinfeld_logo.svg/1280px-Seinfeld_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" id="head">
+        <div id="subNav" class="subNav"></div>
+    </div>
+
+    <br><br><br>
+
+    <div id="content">
+        <h1><i>The</i> "Seinfeld"</h1>
+        <h3>The show about nothing.</h3>
+        <p>Seinfeld is a show where 4 friends: Jerry, Elaine, George, and Kramer live in New York City. It follows their everyday lives with their unique quirks and the group dynamics. The show highlights their disagreements, misunderstandings, and awkward situations they run into. Each problem they encounter they all use their was of resolving conflict.</p>
+        <br><br>
+        <div class="row-split">
+            <div>
+                <h2>The Parking Garage</h2>
+                <iframe class="video-container" src="https://drive.google.com/file/d/1vLf2a6pv2DuYzZbxUgzmZrayrRrOCYEG/preview" allowfullscreen width="640" height="480" allow="autoplay"></iframe>
+            </div>
+            <div>
+                <h2>The Chinese Restaurant</h2>
+                <iframe class="video-container" src="https://drive.google.com/file/d/1IyZN4QC4Ldgex1W8EouQ9jq9DD1NW3Gm/preview" allowfullscreen width="640" height="480" allow="autoplay"></iframe>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
