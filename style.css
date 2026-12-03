@@ -72,7 +72,12 @@ body.dark-mode #head {
     /* justify-content: space-around; */
     width: 75vw;
     gap: 5%;
-    /* margin-right: calc(5%); */
+}
+
+.split-video-outercontainer {
+    left: 0;
+    width: 100%;
+    justify-content: center;
 }
 
 .split-elm {
